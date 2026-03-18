@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:#222;
+    font-family: Arial;
+}
+
+.calculator {
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: right;
+    padding: 1px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 25px;
+    
+    
+}
+
+button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.operator {
+    background: orange;
+}
+
+.equal {
+    background: green;
+    color: white;
+}
+
+.clear {
+    background: red;
+    color: white;
+}
+.cc{
+background: blue;
+color: white;
+}
+.bb{
+    background: purple;
+    color: white;
+}
+.ll{
+    background: black;
+    color: white;
+}
+.mm{
+    background: pink;
+}
+.delete{
+    background: rgb(233, 15, 149);
+    color: white;
+}
+.percentage{
+    background: peru;
+    color: white;
+}
